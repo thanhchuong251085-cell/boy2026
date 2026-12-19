@@ -2,6 +2,8 @@
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/BU6MW4VzT7U/hqdefault.jpg" group-title="Giọng ca để đời",Giọng ca để đời
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 http://dvrfl05.bozztv.com/vch_vchannel5/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="LIVE EVENTS 🔴" tvg-logo="https://daknong.1cdn.vn/2025/02/06/den-am-hon-review-phim-va-lich-chieu-tai-viet-nam.jpg", Tàn Phá - phim mỹ
+https://a.kvp1202.com/20261219/Z98HAI3W/index.m3u8
 #EXTINF:-1 group-title="LIVE EVENTS 🔴" tvg-logo="https://daknong.1cdn.vn/2025/02/06/den-am-hon-review-phim-va-lich-chieu-tai-viet-nam.jpg", Kẻ Nhân Giống
 https://a.kvp1202.com/20261213/5R9gbVzE/index.m3u8
 #EXTINF:-1 group-title="LIVE EVENTS 🔴" tvg-logo="https://daknong.1cdn.vn/2025/02/06/den-am-hon-review-phim-va-lich-chieu-tai-viet-nam.jpg", Tàu Buôn Người
